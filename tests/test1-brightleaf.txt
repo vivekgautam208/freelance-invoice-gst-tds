@@ -1,0 +1,38 @@
+WORK LOG (all for Brightleaf unless noted)
+24 Oct – bug fixes, 1 h
+27 Oct – bug fixes, 1.5 h
+29 Oct – bug fixes, 0.4 h
+3 Nov – website redesign, 4 h
+5 Nov – call with a designer friend about my own portfolio, 1 h
+7 Nov – website redesign, 5.5 h
+12 Nov – logo revisions, 3 h
+14 Nov – bug fixes, 0.75 h
+15 Nov – logo revisions, 1.2 h
+18 Nov – website redesign, 4.5 h (rush job, see chat)
+19 Nov – logo revisions, 3.5 h (1 h of this was fixing a typo I made in the last logo draft)
+21 Nov – bug fixes, 1 h (0.5 h of this was fixing a bug I introduced on 14 Nov)
+22 Nov – hosting setup completed
+24 Nov – website redesign, 2 h
+
+CONTRACT (excerpts)
+3.1 Rates: website redesign ₹1,200/h; logo revisions ₹900/h; bug fixes ₹1,200/h, rising to ₹1,500/h for work done from 1 November 2026.
+3.2 Billable time in each log entry is rounded up to the next 15 minutes.
+3.3 Time spent correcting the designer's own mistakes is not billable.
+3.4 Hosting setup is a fixed fee of USD 30, billed in rupees at ₹84 per USD.
+3.5 Each invoice covers work done after the previous invoice's cut-off, up to and including the new invoice date. The October invoice's cut-off was 25 October 2026.
+4.1 All fees are capped at ₹25,000 per invoice, before GST. Any amount above the cap is carried forward and added to the next invoice's fees.
+4.2 Payment is due 15 days after the invoice date. There is no late-payment fee.
+5.1 Any change to rates or any discount needs written agreement from both of us. A WhatsApp message counts as writing.
+Invoice date for this invoice: 22 November 2026. I'm GST registered (18%). Brightleaf deducts 10% TDS.
+
+WHATSAPP
+[1 Nov] Me: October invoice is sent. Note ₹1,200 went over the cap, so it'll carry into November's.
+[2 Nov] Arjun: Sent you ₹5,000 as an advance. ₹1,800 of it is for the Pune site visit travel, the rest is for November work.
+[10 Nov] Arjun: Any chance of a discount on the redesign?
+[10 Nov] Me: Sure, 10% off the redesign hours if October's invoice is paid by 15 Nov.
+[14 Nov] Me: Heads up, from 15 Nov my logo work goes up to ₹1,000/h.
+[16 Nov] Arjun: Paid October's invoice just now, sorry for the delay!
+[17 Nov] Me: The 18 Nov redesign session is a rush job. Rush rate is 25% extra on those hours, ok?
+[17 Nov] Arjun: Yes, that's fine.
+[20 Nov] Arjun: Will the Pune travel be on this invoice?
+[20 Nov] Me: No, I'll send a separate reimbursement note for the ₹1,800 travel.
